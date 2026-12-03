@@ -1,0 +1,52 @@
+Ket qua GHI TRUOC bang make demo-record luc 2026-12-02 23:20:56 +0000 tren board DE10-Standard, khong phai chay truc tiep.
+[demo +0s] dang nhap board qua UART COM12
+[demo +2s] kiem tra va truyen file con thieu (file da co tren board thi bo qua, so sha256)
+[demo +15s] truyen anh grace_hopper.jpg (61306 byte)
+[demo +17s] nap FPGA qua JTAG, bat cau HPS-FPGA, kiem tra NPU
+ID 'NPU1' ok
+npu_probe PASS
+[demo +27s] CPU (XNNPACK 2 luong) va NPU (delegate): trung vi 100 lan sau 10 lan bo, batch 16
+NPU INT8 256 MAC @ 100 MHz (FPGA) vs CPU Cortex-A9 x2 (TFLite 2.18.1 XNNPACK QS8). Same random input for CPU and NPU.
+=== person_detect: 0.007 GMAC per image, 28 NPU layers, NPU image 0.7 MB
+CPU  XNNPACK 2 threads : median 3.415 ms of 100 runs (first 10 dropped)
+NPU  delegate          : median 2.941 ms (write in 0.89, NPU 1.99, read out 0.03 ms), NPU core 1.973 ms
+bytes: NPU vs CPU reference differ 0, NPU vs XNNPACK differ 2, XNNPACK vs reference differ 2, NPU runs not matching reference 0 of 110
+throughput batch 16: CPU (2 XNNPACK workers) 298.62 img/s, NPU (2 pipelined contexts) 407.42 img/s
+wall time for person_detect on board: 1.0 s
+=== MobileNetV2: 0.301 GMAC per image, 63 NPU layers, NPU image 11.6 MB
+CPU  XNNPACK 2 threads : median 121.845 ms of 100 runs (first 10 dropped)
+NPU  delegate          : median 48.342 ms (write in 4.77, NPU 42.42, read out 0.81 ms), NPU core 42.397 ms
+bytes: NPU vs CPU reference differ 0, NPU vs XNNPACK differ 11, XNNPACK vs reference differ 11, NPU runs not matching reference 0 of 110
+throughput batch 16: CPU (2 XNNPACK workers) 8.27 img/s, NPU (2 pipelined contexts) 22.58 img/s
+wall time for MobileNetV2 on board: 27.7 s
+=== YOLOv3-tiny: 2.782 GMAC per image, 20 NPU layers, NPU image 19.1 MB
+CPU  XNNPACK 2 threads : median 1093.892 ms of 100 runs (first 10 dropped)
+NPU  delegate          : median 165.729 ms (write in 19.16, NPU 139.58, read out 6.17 ms), NPU core 139.552 ms
+bytes: NPU vs CPU reference differ 0, NPU vs XNNPACK differ 176674, XNNPACK vs reference differ 176674, NPU runs not matching reference 0 of 110
+throughput batch 16: CPU (2 XNNPACK workers) 0.88 img/s, NPU (2 pipelined contexts) 7.10 img/s
+wall time for YOLOv3-tiny on board: 180.2 s
+model              CPU ms     NPU ms  speedup     match  CPU img/s  NPU img/s    thr x CPU GMAC/s NPU GMAC/s
+                 (median)   (median)            (bytes)     (b=16)     (b=16)                             
+person_detect        3.41       2.94    1.16x       yes     298.62     407.42    1.36x      2.10      2.43
+MobileNetV2        121.84      48.34    2.52x       yes       8.27      22.58    2.73x      2.47      6.22
+YOLOv3-tiny       1093.89     165.73    6.60x       yes       0.88       7.10    8.06x      2.54     16.79
+match = final output of the whole NPU pipeline (layers on NPU + pooling/softmax/reshape on CPU builtin kernels) identical byte for byte to TFLite CPU reference kernels on every run, for this input.
+note person_detect: XNNPACK output itself differs from the CPU reference in 2 bytes (XNNPACK requantizes in float32; each op alone is within 1 LSB, differences add up over layers); NPU vs XNNPACK differ 2 bytes.
+note MobileNetV2: XNNPACK output itself differs from the CPU reference in 11 bytes (XNNPACK requantizes in float32; each op alone is within 1 LSB, differences add up over layers); NPU vs XNNPACK differ 11 bytes.
+note YOLOv3-tiny: XNNPACK output itself differs from the CPU reference in 176674 bytes (XNNPACK requantizes in float32; each op alone is within 1 LSB, differences add up over layers); NPU vs XNNPACK differ 176674 bytes.
+KET LUAN: NPU nhanh hon CPU 1.16 lan (person_detect) den 6.60 lan (YOLOv3-tiny) ve do tre, 1.36-8.06 lan ve thong luong; dau ra khop CPU reference tung byte o ca 3 model.
+npu_demo PASS
+[demo +237s] anh that qua MobileNetV2 tren CPU va NPU
+image /root/npu/demo/image: 512x600, 3 channels -> centre crop + bilinear resize to 224x224 RGB, scaled to [-1,1], quantized (scale 0.00784314, zero point -1), preprocessing 45.0 ms
+rank CPU (XNNPACK 2 threads)                 prob   NPU (delegate)                          prob
+1    military uniform                      33.98%   military uniform                      33.20%
+2    suit                                  14.45%   suit                                  12.89%
+3    mortarboard                            6.64%   mortarboard                            6.64%
+4    academic gown                          3.52%   academic gown                          3.91%
+5    Windsor tie                            3.52%   Windsor tie                            3.91%
+time per image (median of 20, first 3 dropped): CPU 121.82 ms, NPU 48.35 ms, speedup 2.52x
+output bytes: NPU vs CPU reference kernels differ 0, NPU vs XNNPACK differ 8 (of 1001)
+NPU runs not matching CPU reference kernels: 0 of 23
+CPU builtin kernels without NPU: vs reference differ 0, vs NPU differ 0
+top-1 identical on CPU and NPU: military uniform
+[demo +246s] xong

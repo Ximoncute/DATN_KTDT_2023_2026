@@ -1,0 +1,81 @@
+[*] GTKWave save file for build/wave/conv0.fst
+[dumpfile] "build/wave/conv0.fst"
+[timestart] 0
+[size] 1600 900
+[pos] -1 -1
+*-23.800000 0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] TOP.
+[treeopen] TOP.npu_top.
+[sst_width] 260
+[signals_width] 300
+[sst_expanded] 1
+[sst_vpaned_height] 260
+@200
+-Clock and sequencer
+@28
+TOP.npu_top.clk
+@24
+TOP.npu_top.seq[2:0]
+@22
+TOP.npu_top.pc[31:0]
+TOP.npu_top.opc[7:0]
+@28
+TOP.npu_top.ins_valid
+TOP.npu_top.ins_pop
+@200
+-Avalon read master
+@28
+TOP.npu_top.rm_read
+TOP.npu_top.rm_waitrequest
+@22
+TOP.npu_top.rm_address[31:0]
+@24
+TOP.npu_top.rm_burstcount[4:0]
+@28
+TOP.npu_top.rm_readdatavalid
+TOP.npu_top.ld_push
+TOP.npu_top.ld_done
+@200
+-Avalon write master
+@28
+TOP.npu_top.wm_write
+TOP.npu_top.wm_waitrequest
+@22
+TOP.npu_top.wm_address[31:0]
+@24
+TOP.npu_top.wm_burstcount[4:0]
+@28
+TOP.npu_top.wm_writeresponsevalid
+TOP.npu_top.st_push
+TOP.npu_top.st_done
+@200
+-Compute and MAC
+@28
+TOP.npu_top.c_start
+@24
+TOP.npu_top.u_compute.state[2:0]
+@28
+TOP.npu_top.c_active
+TOP.npu_top.c_mac_busy
+TOP.npu_top.c_a_rd_en
+TOP.npu_top.c_w_rd_en
+TOP.npu_top.u_compute.u_mac.in_valid
+TOP.npu_top.u_compute.u_mac.out_valid
+TOP.npu_top.c_acc_wr_en
+TOP.npu_top.c_done
+@200
+-PPU
+@28
+TOP.npu_top.fin_req
+TOP.npu_top.fin_ack
+TOP.npu_top.ppu_busy
+TOP.npu_top.p_o_wr_en
+@200
+-End
+@28
+TOP.npu_top.done_flag
+TOP.npu_top.halted_flag
+@24
+TOP.npu_top.cnt_cycles[63:0]
+[pattern_trace] 1
+[pattern_trace] 0

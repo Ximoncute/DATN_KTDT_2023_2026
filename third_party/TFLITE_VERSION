@@ -1,0 +1,4 @@
+TENSORFLOW_VERSION=2.18.1
+FLATBUFFERS_VERSION=24.3.25
+TENSORFLOW_URL=https://github.com/tensorflow/tensorflow/archive/refs/tags/v2.18.1.tar.gz
+FLATBUFFERS_URL=https://github.com/google/flatbuffers/archive/refs/tags/v24.3.25.tar.gz

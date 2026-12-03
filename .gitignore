@@ -1,0 +1,13 @@
+/build/
+/third_party/*
+!/third_party/TFLITE_VERSION
+/models/*
+!/models/MODELS.sha256
+!/models/MODELS.list
+*.sof
+*.rbf
+*.tflite
+/baocao/*.docx
+baocao/doan_ma/
+/docs/
+/baocao/
