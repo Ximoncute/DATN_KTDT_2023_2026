@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1390" height="486" font-family="DejaVu Sans Mono, monospace" font-size="11">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="10" y="20" font-size="14" font-family="DejaVu Sans, sans-serif" font-weight="bold">Phóng to 500 ns từ lệnh CONV đầu tiên: SETUP → LOAD0 → RUN (lưới 50 ns = 5 chu kỳ)</text>
+<line x1="213.6" y1="48" x2="213.6" y2="456" stroke="#e4e4e4"/>
+<text x="215.6" y="44" fill="#666">6300 ns</text>
+<line x1="331.6" y1="48" x2="331.6" y2="456" stroke="#e4e4e4"/>
+<text x="333.6" y="44" fill="#666">6350 ns</text>
+<line x1="449.6" y1="48" x2="449.6" y2="456" stroke="#e4e4e4"/>
+<text x="451.6" y="44" fill="#666">6400 ns</text>
+<line x1="567.6" y1="48" x2="567.6" y2="456" stroke="#e4e4e4"/>
+<text x="569.6" y="44" fill="#666">6450 ns</text>
+<line x1="685.6" y1="48" x2="685.6" y2="456" stroke="#e4e4e4"/>
+<text x="687.6" y="44" fill="#666">6500 ns</text>
+<line x1="803.6" y1="48" x2="803.6" y2="456" stroke="#e4e4e4"/>
+<text x="805.6" y="44" fill="#666">6550 ns</text>
+<line x1="921.6" y1="48" x2="921.6" y2="456" stroke="#e4e4e4"/>
+<text x="923.6" y="44" fill="#666">6600 ns</text>
+<line x1="1039.6" y1="48" x2="1039.6" y2="456" stroke="#e4e4e4"/>
+<text x="1041.6" y="44" fill="#666">6650 ns</text>
+<line x1="1157.6" y1="48" x2="1157.6" y2="456" stroke="#e4e4e4"/>
+<text x="1159.6" y="44" fill="#666">6700 ns</text>
+<line x1="1275.6" y1="48" x2="1275.6" y2="456" stroke="#e4e4e4"/>
+<text x="1277.6" y="44" fill="#666">6750 ns</text>
+<line x1="249" y1="50" x2="249" y2="456" stroke="#c0392b" stroke-dasharray="3,3"/>
+<text x="182" y="73" text-anchor="end">clk</text>
+<polyline fill="none" stroke="#1f6fb2" stroke-width="1.2" points="190,77 201.8,77 201.8,61 213.6,61 213.6,77 225.4,77 225.4,61 237.2,61 237.2,77 249,77 249,61 260.8,61 260.8,77 272.6,77 272.6,61 284.4,61 284.4,77 296.2,77 296.2,61 308,61 308,77 319.8,77 319.8,61 331.6,61 331.6,77 343.4,77 343.4,61 355.2,61 355.2,77 367,77 367,61 378.8,61 378.8,77 390.6,77 390.6,61 402.4,61 402.4,77 414.2,77 414.2,61 426,61 426,77 437.8,77 437.8,61 449.6,61 449.6,77 461.4,77 461.4,61 473.2,61 473.2,77 485,77 485,61 496.8,61 496.8,77 508.6,77 508.6,61 520.4,61 520.4,77 532.2,77 532.2,61 544,61 544,77 555.8,77 555.8,61 567.6,61 567.6,77 579.4,77 579.4,61 591.2,61 591.2,77 603,77 603,61 614.8,61 614.8,77 626.6,77 626.6,61 638.4,61 638.4,77 650.2,77 650.2,61 662,61 662,77 673.8,77 673.8,61 685.6,61 685.6,77 697.4,77 697.4,61 709.2,61 709.2,77 721,77 721,61 732.8,61 732.8,77 744.6,77 744.6,61 756.4,61 756.4,77 768.2,77 768.2,61 780,61 780,77 791.8,77 791.8,61 803.6,61 803.6,77 815.4,77 815.4,61 827.2,61 827.2,77 839,77 839,61 850.8,61 850.8,77 862.6,77 862.6,61 874.4,61 874.4,77 886.2,77 886.2,61 898,61 898,77 909.8,77 909.8,61 921.6,61 921.6,77 933.4,77 933.4,61 945.2,61 945.2,77 957,77 957,61 968.8,61 968.8,77 980.6,77 980.6,61 992.4,61 992.4,77 1004.2,77 1004.2,61 1016,61 1016,77 1027.8,77 1027.8,61 1039.6,61 1039.6,77 1051.4,77 1051.4,61 1063.2,61 1063.2,77 1075,77 1075,61 1086.8,61 1086.8,77 1098.6,77 1098.6,61 1110.4,61 1110.4,77 1122.2,77 1122.2,61 1134,61 1134,77 1145.8,77 1145.8,61 1157.6,61 1157.6,77 1169.4,77 1169.4,61 1181.2,61 1181.2,77 1193,77 1193,61 1204.8,61 1204.8,77 1216.6,77 1216.6,61 1228.4,61 1228.4,77 1240.2,77 1240.2,61 1252,61 1252,77 1263.8,77 1263.8,61 1275.6,61 1275.6,77 1287.4,77 1287.4,61 1299.2,61 1299.2,77 1311,77 1311,61 1322.8,61 1322.8,77 1334.6,77 1334.6,61 1346.4,61 1346.4,77 1358.2,77 1358.2,61 1370,61 1370,77 1370,77 "/>
+<rect x="201.8" y="61" width="11.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="225.4" y="61" width="11.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="249" y="61" width="11.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="272.6" y="61" width="11.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="296.2" y="61" width="11.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="319.8" y="61" width="11.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="343.4" y="61" width="11.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="367" y="61" width="11.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="390.6" y="61" width="11.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="414.2" y="61" width="11.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="437.8" y="61" width="11.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="461.4" y="61" width="11.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="485" y="61" width="11.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="508.6" y="61" width="11.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="532.2" y="61" width="11.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="555.8" y="61" width="11.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="579.4" y="61" width="11.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="603" y="61" width="11.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="626.6" y="61" width="11.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="650.2" y="61" width="11.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="673.8" y="61" width="11.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="697.4" y="61" width="11.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="721" y="61" width="11.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="744.6" y="61" width="11.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="768.2" y="61" width="11.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="791.8" y="61" width="11.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="815.4" y="61" width="11.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="839" y="61" width="11.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="862.6" y="61" width="11.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="886.2" y="61" width="11.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="909.8" y="61" width="11.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="933.4" y="61" width="11.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="957" y="61" width="11.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="980.6" y="61" width="11.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="1004.2" y="61" width="11.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="1027.8" y="61" width="11.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="1051.4" y="61" width="11.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="1075" y="61" width="11.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="1098.6" y="61" width="11.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="1122.2" y="61" width="11.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="1145.8" y="61" width="11.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="1169.4" y="61" width="11.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="1193" y="61" width="11.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="1216.6" y="61" width="11.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="1240.2" y="61" width="11.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="1263.8" y="61" width="11.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="1287.4" y="61" width="11.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="1311" y="61" width="11.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="1334.6" y="61" width="11.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="1358.2" y="61" width="11.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/>
+<rect x="0" y="82" width="1390" height="26" fill="#f6f8fb"/>
+<text x="182" y="99" text-anchor="end">opc</text>
+<polygon points="190,95 193,87 198.8,87 201.8,95 198.8,103 193,103" fill="#fde9d9" stroke="#555566" stroke-width="0.8"/>
+<polygon points="201.8,95 204.8,87 246,87 249,95 246,103 204.8,103" fill="#fde9d9" stroke="#555566" stroke-width="0.8"/>
+<polygon points="249,95 252,87 1367,87 1370,95 1367,103 252,103" fill="#fde9d9" stroke="#555566" stroke-width="0.8"/><text x="809.5" y="99" text-anchor="middle">CONV</text>
+<text x="182" y="125" text-anchor="end">c_start</text>
+<polyline fill="none" stroke="#1f6fb2" stroke-width="1.2" points="190,129 249,129 249,113 272.6,113 272.6,129 1370,129 "/>
+<rect x="249" y="113" width="23.6" height="16" fill="#1f6fb2" fill-opacity="0.18"/>
+<rect x="0" y="134" width="1390" height="26" fill="#f6f8fb"/>
+<text x="182" y="151" text-anchor="end">compute.state</text>
+<polygon points="190,147 193,139 269.6,139 272.6,147 269.6,155 193,155" fill="#e2f0d9" stroke="#555566" stroke-width="0.8"/><text x="231.3" y="151" text-anchor="middle">IDLE</text>
+<polygon points="272.6,147 275.6,139 647.2,139 650.2,147 647.2,155 275.6,155" fill="#e2f0d9" stroke="#555566" stroke-width="0.8"/><text x="461.4" y="151" text-anchor="middle">SETUP</text>
+<polygon points="650.2,147 653.2,139 1072,139 1075,147 1072,155 653.2,155" fill="#e2f0d9" stroke="#555566" stroke-width="0.8"/><text x="862.6" y="151" text-anchor="middle">LOAD0</text>
+<polygon points="1075,147 1078,139 1367,139 1370,147 1367,155 1078,155" fill="#e2f0d9" stroke="#555566" stroke-width="0.8"/><text x="1222.5" y="151" text-anchor="middle">RUN</text>
+<text x="182" y="177" text-anchor="end">SRAM A đọc</text>
+<polyline fill="none" stroke="#1f6fb2" stroke-width="1.2" points="190,181 1098.6,181 1098.6,165 1370,165 "/>
+<rect x="1098.6" y="165" width="271.4" height="16" fill="#1f6fb2" fill-opacity="0.18"/>
+<rect x="0" y="186" width="1390" height="26" fill="#f6f8fb"/>
+<text x="182" y="203" text-anchor="end">SRAM W đọc</text>
+<polyline fill="none" stroke="#1f6fb2" stroke-width="1.2" points="190,207 650.2,207 650.2,191 1027.8,191 1027.8,207 1370,207 "/>
+<rect x="650.2" y="191" width="377.6" height="16" fill="#1f6fb2" fill-opacity="0.18"/>
+<text x="182" y="229" text-anchor="end">mac.in_valid</text>
+<polyline fill="none" stroke="#1f6fb2" stroke-width="1.2" points="190,233 1122.2,233 1122.2,217 1370,217 "/>
+<rect x="1122.2" y="217" width="247.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/>
+<rect x="0" y="238" width="1390" height="26" fill="#f6f8fb"/>
+<text x="182" y="255" text-anchor="end">mac.out_valid</text>
+<polyline fill="none" stroke="#1f6fb2" stroke-width="1.2" points="190,259 1240.2,259 1240.2,243 1370,243 "/>
+<rect x="1240.2" y="243" width="129.8" height="16" fill="#1f6fb2" fill-opacity="0.18"/>
+<text x="182" y="281" text-anchor="end">acc_wr_en</text>
+<polyline fill="none" stroke="#1f6fb2" stroke-width="1.2" points="190,285 1263.8,285 1263.8,269 1370,269 "/>
+<rect x="1263.8" y="269" width="106.2" height="16" fill="#1f6fb2" fill-opacity="0.18"/>
+<rect x="0" y="290" width="1390" height="26" fill="#f6f8fb"/>
+<text x="182" y="307" text-anchor="end">rm_read</text>
+<polyline fill="none" stroke="#1f6fb2" stroke-width="1.2" points="190,311 249,311 249,295 296.2,295 296.2,311 437.8,311 437.8,295 485,295 485,311 815.4,311 815.4,295 862.6,295 862.6,311 1193,311 1193,295 1240.2,295 1240.2,311 1370,311 "/>
+<rect x="249" y="295" width="47.2" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="437.8" y="295" width="47.2" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="815.4" y="295" width="47.2" height="16" fill="#1f6fb2" fill-opacity="0.18"/><rect x="1193" y="295" width="47.2" height="16" fill="#1f6fb2" fill-opacity="0.18"/>
+<text x="182" y="333" text-anchor="end">rm_address</text>
+<polygon points="190,329 193,321 246,321 249,329 246,337 193,337" fill="#eef3fb" stroke="#555566" stroke-width="0.8"/>
+<polygon points="249,329 252,321 269.6,321 272.6,329 269.6,337 252,337" fill="#eef3fb" stroke="#555566" stroke-width="0.8"/>
+<polygon points="272.6,329 275.6,321 434.8,321 437.8,329 434.8,337 275.6,337" fill="#eef3fb" stroke="#555566" stroke-width="0.8"/><text x="355.2" y="333" text-anchor="middle">300a4b40</text>
+<polygon points="437.8,329 440.8,321 458.4,321 461.4,329 458.4,337 440.8,337" fill="#eef3fb" stroke="#555566" stroke-width="0.8"/>
+<polygon points="461.4,329 464.4,321 812.4,321 815.4,329 812.4,337 464.4,337" fill="#eef3fb" stroke="#555566" stroke-width="0.8"/><text x="638.4" y="333" text-anchor="middle">3004dc00</text>
+<polygon points="815.4,329 818.4,321 836,321 839,329 836,337 818.4,337" fill="#eef3fb" stroke="#555566" stroke-width="0.8"/>
+<polygon points="839,329 842,321 1190,321 1193,329 1190,337 842,337" fill="#eef3fb" stroke="#555566" stroke-width="0.8"/><text x="1016" y="333" text-anchor="middle">3004df00</text>
+<polygon points="1193,329 1196,321 1213.6,321 1216.6,329 1213.6,337 1196,337" fill="#eef3fb" stroke="#555566" stroke-width="0.8"/>
+<polygon points="1216.6,329 1219.6,321 1367,321 1370,329 1367,337 1219.6,337" fill="#eef3fb" stroke="#555566" stroke-width="0.8"/><text x="1293.3" y="333" text-anchor="middle">3004e200</text>
+<rect x="0" y="342" width="1390" height="26" fill="#f6f8fb"/>
+<text x="182" y="359" text-anchor="end">rm_burstcount</text>
+<polygon points="190,355 193,347 458.4,347 461.4,355 458.4,363 193,363" fill="#eef3fb" stroke="#555566" stroke-width="0.8"/><text x="325.7" y="359" text-anchor="middle">4</text>
+<polygon points="461.4,355 464.4,347 812.4,347 815.4,355 812.4,363 464.4,363" fill="#eef3fb" stroke="#555566" stroke-width="0.8"/><text x="638.4" y="359" text-anchor="middle">12</text>
+<polygon points="815.4,355 818.4,347 836,347 839,355 836,363 818.4,363" fill="#eef3fb" stroke="#555566" stroke-width="0.8"/><text x="827.2" y="359" text-anchor="middle">4</text>
+<polygon points="839,355 842,347 1190,347 1193,355 1190,363 842,363" fill="#eef3fb" stroke="#555566" stroke-width="0.8"/><text x="1016" y="359" text-anchor="middle">12</text>
+<polygon points="1193,355 1196,347 1213.6,347 1216.6,355 1213.6,363 1196,363" fill="#eef3fb" stroke="#555566" stroke-width="0.8"/><text x="1204.8" y="359" text-anchor="middle">4</text>
+<polygon points="1216.6,355 1219.6,347 1367,347 1370,355 1367,363 1219.6,363" fill="#eef3fb" stroke="#555566" stroke-width="0.8"/><text x="1293.3" y="359" text-anchor="middle">12</text>
+<text x="182" y="385" text-anchor="end">rm_readdatavalid</text>
+<polyline fill="none" stroke="#1f6fb2" stroke-width="1.2" points="190,373 1370,373 "/>
+<rect x="190" y="373" width="1180" height="16" fill="#1f6fb2" fill-opacity="0.18"/>
+<rect x="0" y="394" width="1390" height="26" fill="#f6f8fb"/>
+<text x="182" y="411" text-anchor="end">ld_done</text>
+<polyline fill="none" stroke="#1f6fb2" stroke-width="1.2" points="190,415 1370,415 "/>
+
+<text x="182" y="437" text-anchor="end">ppu_busy</text>
+<polyline fill="none" stroke="#1f6fb2" stroke-width="1.2" points="190,441 1370,441 "/>
+
+<text x="190" y="476" fill="#666" font-family="DejaVu Sans, sans-serif">Nguồn: /home/hieucute/NPU_DATN/build/wave/conv0.vcd (Verilator, lớp CONV_2D số 2 của person_detect, 100 MHz). Vạch đỏ đứt: cạnh lên c_start (bắt đầu một lệnh tính).</text>
+</svg>

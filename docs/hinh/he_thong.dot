@@ -1,0 +1,53 @@
+digraph he_thong {
+  rankdir=LR;
+  compound=true;
+  fontname="Helvetica";
+  node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=11, fillcolor="#eef3fb"];
+  edge [fontname="Helvetica", fontsize=9];
+  label="Hệ thống trên DE10-Standard (Cyclone V 5CSXFC6D6F31C6). Đỏ: luồng lệnh/điều khiển. Xanh: luồng dữ liệu.";
+  labelloc=t;
+
+  subgraph cluster_pc {
+    label="PC (Windows + WSL)"; style="rounded,dashed"; color="#888888";
+    pc_make [label="make demo / uartctl.exe\n(C++)"];
+    pc_jtag [label="quartus_pgm\n(nạp .sof qua JTAG)"];
+  }
+
+  subgraph cluster_hps {
+    label="HPS (phần cứng cứng của chip)"; style="rounded,filled"; fillcolor="#f6f6f6"; color="#999999";
+    arm [label="ARM Cortex-A9 × 2\n925 MHz, Linux 4.5\nTFLite + delegate NPU", fillcolor="#fde9d9"];
+    uart [label="UART0\n921600 baud"];
+    l3 [label="L3 interconnect"];
+    sdrc [label="SDRAM controller"];
+    lw [label="Cầu LW H2F\n32 bit"];
+    f2h [label="Cầu F2H\n128 bit (AXI3)"];
+  }
+
+  ddr [label="DDR3 1 GB\nvùng NPU 0x30000000, 256 MB\n(/dev/mem, không cache)", fillcolor="#e2f0d9"];
+
+  subgraph cluster_fpga {
+    label="FPGA (phần logic lập trình được)"; style="rounded,filled"; fillcolor="#f3f8ff"; color="#7a9cc6";
+    pll [label="PLL\nCLOCK_50 → 100 MHz"];
+    csr [label="CSR NPU\n0xFF200000"];
+    npu [label="npu_top\n256 MAC INT8, SRAM 2×(64+32+2+8) KB, ACC 2×32 KB\nPPU 8 lane", fillcolor="#d6e4f5"];
+    rm [label="Avalon read master\n128 bit (lệnh + DMA_LD)"];
+    wm [label="Avalon write master\n128 bit (DMA_ST)"];
+  }
+
+  pc_make -> uart [label="lệnh shell, file\n(base64 + sha256)", color="#c0392b"];
+  pc_jtag -> npu [label="cấu hình FPGA\n(USB-Blaster II)", color="#c0392b", style=dashed];
+  uart -> arm [color="#c0392b"];
+  arm -> l3 [color="#c0392b"];
+  l3 -> lw [label="ghi/đọc CSR", color="#c0392b"];
+  lw -> csr [color="#c0392b"];
+  csr -> npu [label="START, địa chỉ chương trình\nSTATUS, CYCLES", color="#c0392b"];
+  arm -> sdrc [label="ghi đầu vào, đọc đầu ra\n(chép qua vùng không cache)", color="#1f6fb2"];
+  sdrc -> ddr [dir=both, color="#1f6fb2"];
+  npu -> rm [color="#1f6fb2"];
+  npu -> wm [color="#1f6fb2"];
+  rm -> f2h [label="lệnh, trọng số, activation", color="#1f6fb2", dir=back];
+  wm -> f2h [label="kết quả", color="#1f6fb2"];
+  f2h -> l3 [dir=both, color="#1f6fb2"];
+  l3 -> sdrc [dir=both, color="#1f6fb2"];
+  pll -> npu [label="clk", style=dotted];
+}

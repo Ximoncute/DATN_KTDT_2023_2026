@@ -9,5 +9,5 @@
 *.tflite
 /baocao/*.docx
 baocao/doan_ma/
-/docs/
+/docs/tong_hop.md
 /baocao/

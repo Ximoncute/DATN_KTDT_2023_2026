@@ -1,0 +1,41 @@
+digraph luong_npu {
+  rankdir=LR;
+  fontname="Helvetica";
+  node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=11, fillcolor="#eef3fb"];
+  edge [fontname="Helvetica", fontsize=9];
+  label="Bên trong NPU: tên khối trùng module trong rtl/. Đỏ: lệnh. Xanh: dữ liệu.";
+  labelloc=t;
+
+  ddr [label="DDR3\n(qua cầu F2H 128 bit)", fillcolor="#e2f0d9"];
+  rd [label="npu_rd\nfetch lệnh + DMA_LD\nFIFO u_ins, u_desc, u_resp, u_tag"];
+  seq [label="npu_top\nCSR, hàng đợi lệnh,\nsequencer in-order", fillcolor="#fde9d9"];
+  a [label="SRAM A\nnpu_ram_sdp u_a\n2 × 64 KB"];
+  w [label="SRAM W\nnpu_ram_sdp u_w\n2 × 32 KB"];
+  p [label="SRAM P\nnpu_ram_sdp u_p\n2 × 2 KB (bias, M0, shift)"];
+  comp [label="npu_compute\naddr-gen, nạp trọng số"];
+  mac [label="npu_mac_array\n16 × 16 = 256 MAC\n88 cặp DSP + 40 cặp ALM"];
+  acc [label="ACC\nnpu_ram_sdp u_acc\n2 × 512 × 16 × INT32"];
+  ppu [label="npu_ppu\n8 × npu_ppu_lane\n+bias, MBQM, +zp, kẹp, LUT"];
+  o [label="SRAM O\nnpu_ram_sdp u_o\n2 × 8 KB"];
+  wr [label="npu_wr\nDMA_ST, chờ writeresponse\nFIFO u_desc, u_data, u_ret"];
+
+  ddr -> rd [label="burst ≤ 16 × 16 B", color="#1f6fb2"];
+  rd -> seq [label="lệnh 64 B", color="#c0392b"];
+  seq -> rd [label="DMA_LD", color="#c0392b"];
+  seq -> comp [label="CONV / DWCONV / POOLMAX", color="#c0392b"];
+  seq -> ppu [label="FINALIZE / ELTWISE", color="#c0392b"];
+  seq -> wr [label="DMA_ST", color="#c0392b"];
+  rd -> a [color="#1f6fb2"];
+  rd -> w [color="#1f6fb2"];
+  rd -> p [color="#1f6fb2"];
+  a -> comp [label="16 B/chu kỳ", color="#1f6fb2"];
+  w -> comp [label="tile 16 × 16", color="#1f6fb2"];
+  comp -> mac [color="#1f6fb2"];
+  mac -> acc [label="đọc-sửa-ghi INT32", color="#1f6fb2"];
+  acc -> ppu [color="#1f6fb2"];
+  p -> ppu [color="#1f6fb2"];
+  ppu -> o [label="INT8", color="#1f6fb2"];
+  a -> ppu [label="ELTWISE ADD đọc A", color="#1f6fb2", style=dashed];
+  o -> wr [color="#1f6fb2"];
+  wr -> ddr [color="#1f6fb2"];
+}
